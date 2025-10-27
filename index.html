@@ -220,18 +220,18 @@
 				<div class="fragment" data-fragment-index="0">
 					<div class="typesetting">
 						<ul>
-							<li>
+							<li style="margin-bottom:10px;">
 								$\Gamma$ : a graph with vertex set $[n]=\{1,\ldots,n\}$ and edge set
 								$E_\Gamma$.
 							</li>
-							<li>
+							<li style="margin-bottom:10px;">
 								$M_n$ : the set of all real symmetric matrices of size $n$.
 							</li>
-							<li>
+							<li style="margin-bottom:10px;">
 								$A\in M_n$ is called <span class="white">$\Gamma$-shaped</span>
 								if $a_{i,j}=0$ for $\{i,j\}\notin E_\Gamma$.
 							</li>
-							<li>
+							<li style="margin-bottom:10px;">
 								$M_\Gamma$ : the set of all $\Gamma$-shaped matrices
 							</li>
 						</ul>
@@ -355,7 +355,7 @@
 					</h2>
 				</div>
 
-				<table style="font-size: 20px;">
+				<table style="font-size: 20px; margin-bottom: 10px;">
 					<tr>
 						<td><img src="pics/cycleGreen.png" /></td>
 						<td>$\Rightarrow$</td>
@@ -389,22 +389,22 @@
 				<div class="fragment" data-fragment-index="5">
 					<div class="typesetting">
 						<ul>
-							<li>
+							<li style="margin-bottom:5px;">
 								$\lambda=(\lambda_1<\cdots<\lambda_n)$ : <span class="white">a simple spectrum<span>.
 							</li>
-							<li>
+							<li style="margin-bottom:5px;">
 								$M_\lambda$ : the set of all matrices with spectrum $\lambda$.
 							</li>
-							<li>
+							<li style="margin-bottom:5px;">
 								<span class="white">$M_{\Gamma,\lambda}=M_\Gamma\cap M_\lambda$ </span>
 								: the set of all $\Gamma$-shaped matrices with spectrum $\lambda$.
 							</li>
-							<li>
+							<li style="margin-bottom:5px;">
 								If $\lambda$ is generic, then
 								$M_{\Gamma,\lambda}$ is <span class="white">a smooth closed manifold </span>
 								(follows from <span class="blue">Sard's lemma</span>).
 							</li>
-							<li>
+							<li style="margin-bottom:5px;">
 								$\dim M_{\Gamma,\lambda}=2|E_\Gamma|$.
 							</li>
 						</ul>
@@ -422,68 +422,57 @@
 				<div class="fragment">
 					<div class="typesetting">
 						<ul>
-							<li>
+							<li style="margin-bottom:10px;">
 								QR-algorithm preserves spectrum and symmetricity.
 							</li>
-							<li>
-								Therefore QR-algorithm is a cascade (=discrete dynamical system) $D_{QR}$ on the manifold $M_\lambda$.
+							<li style="margin-bottom:10px;">
+								Therefore QR-algorithm is a cascade 
+								(= <span class="white">dynamical system with discrete time</span>) $D_{QR}$ on the manifold $M_\lambda$.
 							</li>
-							<li>
+							<li style="margin-bottom:10px;">
 								For almost any initial matrix $A$, the limit $\lim_{k\to\infty}D_{QR}^k(A)$ is a diagonal matrix.
 							</li>
-							<li>
+							<li style="margin-bottom:10px;">
 								There are $n!$ many diagonal matrices in $M_\lambda$ (namely
 								$diag(\lambda_{\sigma(1)},\ldots,\lambda_{\sigma(n)})$ for all permutations $\sigma\in\Sigma_n$).
 							</li>
-							<li>
-								Conclusion: QR-dynamical system on $M_\lambda$ has $n!$ many stationary points.
+							<li style="margin-bottom:25px;">
+								<span class="white"> Conclusion: </span> 
+								QR-system on $M_\lambda$ has $n!$ many equilibrium points.
 							</li>
 						</ul>
 					</div>
 				</div>
 				<div class="fragment">
 					<div class="typesetting">
-						<ul>
-							<li>
-								Remark: there exists a continuous analogue of QR-system, called the Toda flow. Same properties: it
-								preserves symmetricity, spectrum, and tends to diagonal matrices.
-							</li>
-						</ul>
+						<div class="r-frame">
+							<span class="white"> Remark: </span>  there exists a continuous analogue of QR-system,
+							called <span class="blue">(full symmetric) Toda flow</span>. Same properties: it
+							preserves symmetricity, spectrum, and tends to diagonal matrices.
+						</div>
 					</div>
 				</div>
-				<!--<div class="fragment">
-			<div class="typesetting">
-				<ul>
-					<li>
-						QR-algorithm preserves staircase form of a matrix.
-					</li>
-					<li>
-						Therefore $D_{QR}$ is a dynamical system on the manifold of staircase matrices.
-					</li>
-				</ul>
-			</div>
-		</div>-->
 			</section>
 
 			<section class="white">
 				<div class="r-frame" style="margin-bottom:35px; margin-top:25px;">
-					<h2 class="neon">
+					<h2>
 						Morse-Smale systems
 					</h2>
 				</div>
-				<div class="fragment" data-fragment-index="0">
+				<div class="fragment">
 					<div class="typesetting" style="margin-bottom:30px;">
 						<span>
 							Consider a closed smooth manifold $X$ with a dynamical system $D$ (either discrete or continuous time).
 						</span>
-						<div class="r-frame" style="margin-bottom:15px; margin-top:15px;">
-							<span class="blue">Definition:</span> $D$ is called Morse-Smale system, if
+						<div class="r-frame" style="margin-bottom:30px; margin-top:30px;">
+							<span class="blue">Definition:</span> $D$ is called <span class="red">Morse-Smale system </span>, if
 							<ol>
 								<li>
 									it has finitely many equilibrium points of hyperbolic type,
 								</li>
 								<li>
-									every trajectory tends (at $\pm\infty$) to an equilibrium point,
+									every trajectory tends to an equilibrium point (at $\pm\infty$),
 								</li>
 								<li>
 									stable and unstable manifolds are transversal.
@@ -491,16 +480,16 @@
 							</ol>
 						</div>
 						<p>
-							<span class="white">Remark:</span> gradient field of a Morse function on a Riemanian manifold is an archetypical example
+							<span class="blue">Remark:</span> gradient field of a Morse function on a Riemanian manifold is an archetypical example
 							of Morse-Smale system.
 						</p>
 					</div>
 				</div>
 
-				<div class="fragment" data-fragment-index="0">
+				<div class="fragment">
 					<div class="typesetting" style="margin-bottom:30px;">
 						<div style="margin-bottom:15px; margin-top:15px;">
-							<span class="blue">Fact:</span> Both QR-algorithm and Toda flow are Morse-Smale systems on $M_\lambda$.
+							<span class="blue">Fact (Chernyakov-Sharygin-Sorin'12):</span> Toda flow is a Morse-Smale system on $M_\lambda$.
 							Moreover, there is a Riemanian metric and a Morse function on $M_\lambda$ such that Toda flow is its gradient field.
 						</div>
 					</div>
@@ -510,20 +499,32 @@
 
 			<section class="white">
 				<div class="r-frame" style="margin-bottom:35px; margin-top:25px;">
-					<h2 class="neon">
+					<h2>
 						Morse inequalities
 					</h2>
 				</div>
 
-				<div class="fragment" data-fragment-index="0">
+				<div class="fragment">
 					<div class="typesetting" style="margin-bottom:30px;">
-						<div class="r-frame" style="margin-bottom:15px; margin-top:15px;">
+						<div class="r-frame" style="margin-bottom:25px; margin-top:15px;">
 							<span class="blue">Theorem (Morse inequalities):</span> If $D$ is Morse-Smale system on $X$, then the number
 							of its equilibrium points of index $j$ is at least $\beta_j(X)=\dim H_j(X;R)$, the $j$-th Betti number of $X$.
 						</div>
 						<p>
-							<span class="white">Corollary:</span> the total number of equilibria is at least $\beta(X)=\dim H_\ast(X)$,
+							<span class="blue">Corollary:</span> The total number of equilibria is at least $\beta(X)=\dim H_\ast(X)$,
 							the total Betti number.
+						</p>
+					</div>
+				</div>
+
+				<div class="fragment">
+					<div class="typesetting">
+						<p style="margin-bottom:15px;">
+							This is how topology and homological algebra enters the narrative.
+						</p>
+						<p>
+							In general, computation of Betti numbers of matrix manifold $M_{\Gamma,\lambda}$ is challenging. 
+							However, we can prove certain estimates.
 						</p>
 					</div>
 				</div>
@@ -539,11 +540,12 @@
 				<div class="fragment">
 					<div class="typesetting" style="margin-bottom:30px;">
 						<span>
-							Recall: $M_{\Gamma,\lambda}$ is the space of all real symmetric $\Gamma$-shapted matrices
+							Recall: $M_{\Gamma,\lambda}$ is the space of all real symmetric $\Gamma$-shaped matrices
 							with generic spectrum $\lambda$.
 						</span>
 						<div class="r-frame" style="margin-bottom:15px; margin-top:15px;">
-							<span class="blue">Definition:</span> We say that $\Gamma$-sparse matrices are asymptotically diagonalizable,
+							<span class="blue">Definition:</span> We say that $\Gamma$-sparse matrices are 
+							<span class="white">asymptotically diagonalizable</span>,
 							if, for generic $\lambda$, the manifold $M_{\Gamma,\lambda}$ admits Morse-Smale system with $n!$ many equilibrium
 							points located at diagonal matrices $diag(\lambda_{\sigma(1)},\ldots,\lambda_{\sigma(n)})$.
 						</div>
@@ -558,7 +560,7 @@
 					<div class="typesetting" style="margin-bottom:30px;">
 						<div class="r-frame" style="margin-bottom:15px; margin-top:15px;">
 							<h3 class="white" style="text-align:center;">
-								<span class="rainbow">Goal:</span> We want to understand which $\Gamma$ admit asymptotical diagonalization.
+								<span class="rainbow">Goal:</span> We want to classify graphs $\Gamma$ that admit asymptotical diagonalization.
 							</h3>
 						</div>
 					</div>
@@ -573,26 +575,26 @@
 					</h2>
 				</div>
 
-				<ul class="fragment">
+				<ul class="fragment"  style="margin-bottom:15px;">
 					<li class="typesetting">
 						If $\Gamma=K_n$, the full graph, then $M_{K_n,\lambda}$ is space of all isospectral matrices.
 						It admits diagonalization: QR-algorithm/Toda flow provide one.
 					</li>
 				</ul>
-				<ul class="fragment">
+				<ul class="fragment" style="margin-bottom:15px;">
 					<li class="typesetting">
 						Staircase shaped matrices (aka Hessenberg matrices) are also diagonalizable. QR-algorithm
 						preserves any given staircase shape.
 					</li>
 				</ul>
-				<ul class="fragment">
+				<ul class="fragment" style="margin-bottom:15px;">
 					<li class="typesetting">
 						Sometimes a matrix is not staircase, but it can be made staircase by proper relabeling of vertices.
 					</li>
 				</ul>
 
 
-				<div class="fragment" data-fragment-index="2">
+				<div class="fragment">
 					<div class="typesetting">
 						<table style="font-size: 20px;">
 							<tr>
@@ -637,7 +639,7 @@
 						<p>
 							Which graphs correspond to staircase matrices?
 						</p>
-						<p class="r-frame" style="margin-bottom:15px; margin-top:15px;">
+						<p class="r-frame" style="margin-bottom:30px; margin-top:20px;">
 							<span class="white">Definition (Roberts'69):</span> Graph $\Gamma$ is called
 							<span class="blue">indifference graph</span> if it is the intersection graph
 							of some collection of unit intervals on a line $\mathbb{R}$.
@@ -654,7 +656,7 @@
 				<div class="fragment">
 					<div class="typesetting" style="margin-bottom:30px;">
 						<p class="r-frame" style="margin-bottom:15px; margin-top:15px;">
-							<span class="white">Theorem (Mertzios'08): </span>
+							<span class="red">Theorem (Mertzios'08): </span>
 							$\Gamma$ represents staircase matrix (up to relabelling) $\Leftrightarrow$ $\Gamma$ is an indifference graph.
 						</p>
 					</div>
@@ -680,7 +682,8 @@
 					<div class="typesetting">
 						<div class="r-frame">
 							<h3 style="text-align:center;">
-								<span class="rainbow">Theorem:</span> If $\Gamma$ is not indifference graph, then $\Gamma$-shaped matrices do not admit
+								<span class="rainbow">Theorem:</span> If $\Gamma$ is not indifference graph, 
+								then $\Gamma$-shaped matrices do not admit
 								asymptotical diagonalization algorithm.
 							</h3>
 						</div>
@@ -695,7 +698,7 @@
 							</p>
 							<p class="r-frame" style="margin-bottom:20px;">
 								<span class="rainbow">Main Lemma: </span>
-								If $\Gamma$ is not indifference graph, then the total Betti number $\dim H(M_{\Gamma,\lambda};\mathbb{Z}_2)>n!$.
+								If $\Gamma$ is not indifference graph, then the total Betti number $\dim H_*(M_{\Gamma,\lambda};\mathbb{Z}_2)>n!$.
 							</p>
 
 							<ul style="margin-bottom:15px;">
@@ -723,7 +726,7 @@
 				<div class="white">
 					<p class="r-frame" style="margin-bottom:30px;">
 						<span class="rainbow">Main Lemma: </span>
-						If $\Gamma$ is not indifference graph, then $\dim H(M_{\Gamma,\lambda};\mathbb{Z}_2)>n!$.
+						If $\Gamma$ is not indifference graph, then $\dim H_*(M_{\Gamma,\lambda};\mathbb{Z}_2)>n!$.
 					</p>
 				</div>
 
@@ -732,7 +735,7 @@
 						As usual in math, the task over $\mathbb{C}$ is simpler and more transparent than over $\mathbb{R}$.
 					</div>
 					<div class="typesetting" style="margin-bottom:20px;">
-						Consider the manifold $M^{\mathbb{C}}_{\Gamma,\lambda}$ of Hermitian $\Gamma$-shaped matrices with
+						Consider <span class="neon">	the manifold $M^{\mathbb{C}}_{\Gamma,\lambda}$ </span> of Hermitian $\Gamma$-shaped matrices with
 						the given spectrum $\lambda$. At first, we prove
 					</div>
 				</div>
@@ -741,7 +744,7 @@
 					<div class="typesetting">
 						<p class="r-frame">
 							<span class="blue">Lemma, complex version: </span>
-							If $\Gamma$ is not indifference graph, then $\dim H(M_{\Gamma,\lambda}^{\mathbb{C}};R)>n!$.
+							If $\Gamma$ is not indifference graph, then $\dim H_*(M_{\Gamma,\lambda}^{\mathbb{C}};R)>n!$.
 						</p>
 					</div>
 				</div>
@@ -749,8 +752,8 @@
 				<div class="fragment" style="margin-bottom:20px; margin-top:10px;">
 					<div class="typesetting">
 						<span class="blue">Remark: </span>
-						If $\Gamma$ is indifference graph, then $\dim H(M_{\Gamma,\lambda};\mathbb{Z}_2)=n!$ (De Mari-Pedroni'99)
-						and $\dim H(M_{\Gamma,\lambda}^{\mathbb{C}};R)=n!$ (A.-Buchstaber'21).
+						If $\Gamma$ is indifference graph, then $\dim H_*(M_{\Gamma,\lambda};\mathbb{Z}_2)=n!$ (De Mari-Pedroni'99)
+						and $\dim H_*(M_{\Gamma,\lambda}^{\mathbb{C}};R)=n!$ (A.-Buchstaber'21).
 					</div>
 				</div>
 
@@ -765,19 +768,19 @@
 				</div>
 
 				<div class="white">
-					<ul class="fragment" style="margin-bottom:15px;">
-						<li class="typesetting">
+					<ul class="fragment">
+						<li class="typesetting" style="margin-bottom:10px;">
 							Unitary group $U(n)$ acts on $M^{\mathbb{C}}_n$ <span class="blue">by conjugation</span>.
-							It preserves the spectrum.
+							The action preserves the spectrum.
 						</li>
-						<li class="typesetting">
+						<li class="typesetting" style="margin-bottom:30px;">
 							Let $T\subset U(n)$ be the torus of diagonal matrices. We have induced $T$-action on $M_\lambda^{\mathbb{C}}$.
 						</li>
 					</ul>
 				</div>
 
 
-				<div id="torusActs" class="fragment" style="margin-bottom: 15px; font-size: 20px;">
+				<div id="torusActs" class="fragment" style="margin-bottom: 25px; font-size: 20px;">
 					<table class="noBorders">
 						<tr>
 							<td style="text-align:right;">
@@ -847,11 +850,11 @@
 				</div>
 
 				<div class="white">
-					<ul class="fragment" style="margin-bottom:30px;">
-						<li class="typesetting">
+					<ul class="fragment">
+						<li class="typesetting" style="margin-bottom:10px;">
 							$T$-action on $M_\lambda^{\mathbb{C}}$ <span class="white">preserves $\Gamma$-shape</span> for any graph $\Gamma$.
 						</li>
-						<li class="typesetting">
+						<li class="typesetting" style="margin-bottom:10px;">
 							Therefore, the torus <span class="blue">$T$ acts on $M_{\Gamma,\lambda}^{\mathbb{C}}$</span>.
 						</li>
 					</ul>
@@ -859,7 +862,7 @@
 			</section>
 
 			<section class="white">
-				<div class="r-frame" style="margin-bottom:35px; margin-top:25px;">
+				<div class="r-frame" style="margin-bottom:25px; margin-top:25px;">
 					<h2>
 						Brief intro to key ideas
 					</h2>
@@ -872,12 +875,14 @@
 				</ul>
 				<ul class="fragment">
 					<li class="typesetting" style="margin-bottom:10px;">
-						$x\in X$ is called a fixed point if $tx=x$ for any $t\in T$. The subspace of all fixed points is denoted $X^T$.
+						$x\in X$ is called a <span class="yellow">fixed point</span> if $tx=x$ for any $t\in T$. 
+						The subspace of all fixed points is denoted $X^T$.
 					</li>
 				</ul>
 				<ul class="fragment">
 					<li class="typesetting" style="margin-bottom:25px;">
-						Recall that Euler characteristic of a space is the number $\chi(X)=\dim H^{even}(X)-H^{odd}(X)$.
+						Recall that <span class="yellow">Euler characteristic</span> of a space is the number 
+						$\chi(X)=\dim H^{even}(X)-H^{odd}(X)$.
 					</li>
 				</ul>
 
@@ -899,7 +904,7 @@
 
 				<div class="fragment">
 					<div class="typesetting" style="margin-bottom:20px;">
-						<span class="neon">Corollary: </span>
+						<span class="blue">Corollary: </span>
 						$\beta^{even}-\beta^{odd}=\chi(M_{\Gamma,\lambda}^{\mathbb{C}})=\chi((M_{\Gamma,\lambda}^{\mathbb{C}})^T)=n!$.
 						To prove $\beta^{even}+\beta^{odd}>n!$ it is sufficient to prove $\beta^{odd}>0$.
 					</div>
@@ -918,7 +923,7 @@
 					<div class="typesetting">
 						<span class="blue">Definition (simplified): </span>
 						Assume a torus $T$ acts on a space $X$ with finitely many fixed points.
-						The action is called equivariantly formal if $\beta^{odd}(X)=0$.
+						The action is called <span class="yellow">equivariantly formal</span> if $\beta^{odd}(X)=0$.
 					</div>
 				</div>
 
@@ -991,15 +996,15 @@
 
 
 			<section>
-				<div class="r-frame" style="margin-bottom:30px; margin-top:25px;">
+				<div class="r-frame" style="margin-bottom:35px; margin-top:25px;">
 					<h2 class="neon">
-						How we prove:
+						Reduce to minimal graphs:
 					</h2>
 				</div>
 
 
 				<div class="fragment">
-					<div class="typesetting" style="margin-bottom: 30px;">
+					<div class="typesetting" style="margin-bottom: 40px;">
 						<div class="r-frame">
 							<span class="white">Theorem (Roberts'70):</span> $\Gamma$ is not an indifference graph
 							$\Leftrightarrow$ it has one of the following induced subgraphs:
@@ -1043,7 +1048,7 @@
 						<div class="typesetting">
 							<div class="r-frame">
 								<span class="red">Conclusion:</span> we only need to prove non-formality of $M_{\Gamma,\lambda}^{\mathbb{C}}$
-								for these graphs.
+								for these exceptional graphs.
 							</div>
 						</div>
 					</div>
@@ -1055,13 +1060,13 @@
 
 				<div class="r-frame" style="margin-bottom:30px; margin-top:25px;">
 					<h2 class="white">
-						We checked them all!
+						Check'em all!
 					</h2>
 				</div>
 
 				<ul class="fragment" style="margin-bottom:20px;">
 					<li class="typesetting">
-						<span class="blue">Claw $St_3$. </span>
+						<span class="red">Claw $St_3$. </span>
 						$M_{St_3,\lambda}^{\mathbb{C}}$ is a $6$-dim manifold with 3-dim torus action. Non-formal, proved by
 						Gal-Januszkiewicz (unpublished), also in A.-Buchstaber, "Manifolds of isospectral arrow matrices", 2021.
 					</li>
@@ -1069,7 +1074,7 @@
 
 				<ul class="fragment" style="margin-bottom:20px;">
 					<li class="typesetting">
-						<span class="blue">Cycles $Cy_k$. </span>
+						<span class="red">Cycles $Cy_k$. </span>
 						$M_{Cy_k,\lambda}^{\mathbb{C}}$ is a $2k$-dim manifold with $(k-1)$-dim torus action.
 						Proved non-formal for $k\geq 4$ in
 						A., "Space of isospectral periodic tridiagonal matrices", 2020.
@@ -1078,7 +1083,7 @@
 
 				<ul class="fragment" style="margin-bottom:20px;">
 					<li class="typesetting">
-						<span class="blue"> $Net$:</span>
+						<span class="red"> $Net$:</span>
 						$M_{Net,\lambda}^{\mathbb{C}}$ is a 12-dim manifold with 5-dim torus action.
 						Computed to be non-formal in A.-Sorokin, "Topological approach to diagonalization algorithms", 2023.
 					</li>
@@ -1086,7 +1091,7 @@
 
 				<ul class="fragment" style="margin-bottom:20px;">
 					<li class="typesetting">
-						<span class="blue"> $Sun$:</span>
+						<span class="red"> $Sun$:</span>
 						$M_{Sun,\lambda}^{\mathbb{C}}$ is a 18-dim manifold with 5-dim torus action.
 						Computed to be non-formal in A.-Sorokin, "Topological approach to diagonalization algorithms", 2023.
 					</li>
@@ -1198,10 +1203,11 @@
 
 				<div class="fragment" style="margin-bottom:25px;">
 					<div class="typesetting">
-						Under certain assumption on the action of $T^{k-1}$ on $X^{2n}$
-						(that holds for $M_{Cy_k,\lambda}^{\mathbb{C}}$) we have proven
+						Under certain assumption on the action of $T^{k-1}$ on $X^{2k}$
+						(that holds for $M_{Cy_k,\lambda}^{\mathbb{C}}$) we have
 						<div class="r-frame" style="margin-top:15px;">
-							<span class="red">Theorem (A.-Masuda'19):</span> If $X$ is equivariantly formal, then $X/T\cong S^{n+1}$.
+							<span class="red">Theorem (A.-Masuda'19):</span> If $X$ is equivariantly formal, then $X/T$ is a homology
+							sphere.
 						</div>
 					</div>
 				</div>
@@ -1297,6 +1303,11 @@
 							It is impossible to compute $\beta^{odd}$ of these spaces directly...
 						</div>
 					</div>
+					<div class="fragment fade-in-then-out">
+						<div class="typesetting">
+							Neither it is impossible to describe their orbit spaces...
+						</div>
+					</div>
 					<div class="fragment">
 						<div class="typesetting">
 							Long story short:
@@ -1307,18 +1318,20 @@
 
 				<ul class="fragment">
 					<li class="typesetting" style="margin-bottom:10px;">
-						We consider an invariant $S(X)$ of a torus action on a manifold called face poset. This is a finite poset.
+						We consider an invariant $S(X)$ of a torus action on a manifold called 
+						<span class="yellow">face poset</span>. This is a finite poset.
 					</li>
 					<li class="typesetting" style="margin-bottom:10px;">
-						We (A.-Masuda-Solomadin'22) proved that whenever $X$ is equivariantly formal, $S(X)$ is acyclic up to some degree.
+						We (A.-Masuda-Solomadin'22) proved that whenever $X$ is equivariantly formal, $S(X)$ is 
+						<span class="red">acyclic</span> up to some degree.
 					</li>
 					<li class="typesetting" style="margin-bottom:10px;">
 						We (A.-Sorokin'23) computed low degree homology of $S(M_{Net,\lambda}^{\mathbb{C}})$ and
-						$S(M_{Sun,\lambda}^{\mathbb{C}})$ in Sage and found them nonzero.
+						$S(M_{Sun,\lambda}^{\mathbb{C}})$ in <span class="neon">Sage</span> and <span class="red">found them nonzero</span>.
 					</li>
 					<li class="typesetting" style="margin-bottom:10px;">
 						Therefore $M_{Net,\lambda}^{\mathbb{C}}$ and
-						$M_{Sun,\lambda}^{\mathbb{C}}$ are not formal.
+						$M_{Sun,\lambda}^{\mathbb{C}}$ are <span class="red">not formal</span>.
 					</li>
 				</ul>
 
@@ -1334,36 +1347,38 @@
 
 				<ul class="fragment" style="margin-bottom:15px;">
 					<li class="typesetting">
-						It took 2 days to compute the required homology on our Lab's cluster. The code is available at
-						GitHub, but it is poorly optimized.
+						It took <span class="neon">2 days to compute</span> the required homology on our Lab's cluster. The code is available at
+						<a href="https://github.com/AntonAyzenberg/GKM-homology">GitHub</a>, but it is poorly optimized.
 					</li>
 				</ul>
 
 				<ul class="fragment" style="margin-bottom:15px;">
 					<li class="typesetting">
 						We had an alternative proof of non-formality of $M_{Net,\lambda}^{\mathbb{C}}$ and
-						$M_{Sun,\lambda}^{\mathbb{C}}$ based on GKM-theory. 
+						$M_{Sun,\lambda}^{\mathbb{C}}$ based on <span class="yellow">GKM-theory</span>. 
 					</li>
 				</ul>
 
 				<ul class="fragment" style="margin-bottom:15px;">
 					<li class="typesetting">
-						I explained the complex case: $\beta(M_{\Gamma,\lambda}^{\mathbb{C}})=n!$ iff $\Gamma$ is indifference.
-						The real analogue can be proved similarly, but it requires very recent results in real toric topology.
+						I explained the complex case: 
+						<span class="red">$\beta(M_{\Gamma,\lambda}^{\mathbb{C}})=n!$ iff $\Gamma$ is indifference</span>.
+						The real analogue can be proved similarly, but it requires very recent results in 
+						<span class="yellow">real toric topology</span>.
 					</li>
 				</ul>
 
 				<ul class="fragment" style="margin-bottom:15px;">
 					<li class="typesetting">
 						Hermitian matrices belong to Lie type A. We believe that
-						similar results can be proven in other semisimple Lie types.
+						similar results can be proven in other <span class="yellow">semisimple Lie types</span>.
 					</li>
 				</ul>
 
 				<ul class="fragment" style="margin-bottom:15px;">
 					<li class="typesetting">
-						This is more about a theory. Honestly, I don't know if this story can be applied to speed up 
-						some computations or save memory. This is an open question.
+						This is more about a theory. Honestly, I don't know <span class="neon">if this story can be applied</span> 
+						to actually speed up some computations or save memory. This is an open question.
 					</li>
 				</ul>
 			</section>
@@ -1428,7 +1443,7 @@
 
 
 			<section class="yellow">
-				<div class="r-frame" style="margin-bottom:30px; margin-top:25px;">
+				<div class="r-frame" style="margin-bottom:50px; margin-top:25px;">
 					<h2 class="neon">
 						Technical reference:
 					</h2>
